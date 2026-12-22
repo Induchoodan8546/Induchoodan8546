@@ -17,23 +17,26 @@ My interests lie at the intersection of AI research, software engineering, and p
 - 🤖 Exploring **Local LLMs, Autonomous AI Agents and Agentic Systems**.
 - 🧠 Building solutions using **Machine Learning and Deep Learning**.
 - 💻 Developing intelligent applications and full-stack solutions.
-- 🔬 Interested in AI research, explainable AI and emerging technologies.
+- 🔬 Interested in AI research, Robotics, Quantum computing and emerging technologies.
 - 🚀 Turning experimental ideas into practical, usable products.
 - ✍️ A storyteller who enjoys creative problem-solving.
 
-**My philosophy:** Don't just use technology. Understand it, experiment with it, and build something meaningful with it.
+**My philosophy:** Build it, Whatever it takes.
 
 ---
 
 ## 🏆 Recognition & Achievements
 
 \<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/TinkerHub-Top_200_Projects-blueviolet?style=for-the-badge](https://img.shields.io/badge/TinkerHub-Top_200_Projects-blueviolet?style=for-the-badge)" />
 &#x20; \<img src="[https://img.shields.io/badge/Award-Best_Use_of_Local_LLM-00D9FF?style=for-the-badge](https://img.shields.io/badge/Award-Best_Use_of_Local_LLM-00D9FF?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/TinkerHub-Top_200_Projects-blueviolet?style=for-the-badge](https://img.shields.io/badge/TinkerHub-Top_200_Projects-blueviolet?style=for-the-badge)" />
+<img src="https://img.shields.io/badge/NASA-Space_Apps_Challenge_2025-0B3D91?style=for-the-badge&logo=nasa&logoColor=white" />
+  <img src="https://img.shields.io/badge/Global_Nominee-2025-FFD700?style=for-the-badge" />
 \</p>
 
 - Recognized among the **Top 200 projects** at TinkerHub Useless Projects.
 - Received the **Best Use of Local LLM** award.
+- 🚀 NASA Space Apps Challenge 2025 — Recognized as a **Global Nominee**.
 
 ---
 
@@ -47,6 +50,21 @@ An AI-powered speech transcription and subtitle generation project.
 - Multilingual transcription and translation experimentation.
 - Subtitle generation with SRT support.
 - Python-based processing pipeline.
+
+### 🤖 MRBOT — AI-Powered Bot
+
+An intelligent bot project focused on AI-driven interactions and automation.
+
+- AI-powered functionality.
+- Intelligent interaction workflows.
+- Experimental AI application development.
+
+### 👻 BANSHEE
+
+An AI and software engineering project.
+
+- Intelligent system development.
+- Exploring practical applications of emerging technologies.
 
 ### 🧠 Brain Tumor Classification
 
