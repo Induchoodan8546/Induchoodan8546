@@ -1,4 +1,3 @@
-```markdown
 # 👋 Hi, I'm Induchoodan V S
 
 ### AI Engineer · Full-Stack Developer · Problem Solver
@@ -154,7 +153,11 @@ Exploring intelligent desktop applications powered by locally running language m
 ## 🐍 Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/induchoodan8546/induchoodan8546/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/induchoodan8546/induchoodan8546/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/induchoodan8546/induchoodan8546/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/induchoodan8546/induchoodan8546/output/github-contribution-grid-snake.svg" />
+  </picture>
 </p>
 
 ---
@@ -178,4 +181,3 @@ I'm always interested in collaborating, discussing AI, exploring innovative idea
 <p align="center">
   <b>Building the future, one experiment at a time. 🚀</b>
 </p>
-```
