@@ -1,29 +1,149 @@
-<h1 align="center">Hi 👋, I'm Induchoodan V S</h1>
-<h3 align="center">B.Tech CSE Passionate about AI,ML with skills in python,team management and creative problem solving</h3>
+# 👋 Hi, I'm Induchoodan V S
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=induchoodan8546&label=Profile%20views&color=0e75b6&style=flat" alt="induchoodan8546" /> </p>
+### AI Engineer · Full-Stack Developer · Problem Solver
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=induchoodan8546" alt="induchoodan8546" /></a> </p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Exploring+Local+LLMs+%26+AI+Agents;Machine+Learning+%7C+Deep+Learning;Turning+Ideas+Into+Real+World+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Building+Intelligent+Systems;Exploring+Local+LLMs+%26+AI+Agents;Machine+Learning+%7C+Deep+Learning;Turning+Ideas+Into+Real+World+Solutions)" alt="Typing SVG" /> \</p>
 
-<p align="left"> <a href="https://twitter.com/indu choodan" target="blank"><img src="https://img.shields.io/twitter/follow/indu choodan?logo=twitter&style=for-the-badge" alt="indu choodan" /></a> </p>
+\<p align="center">   \<a href="mailto\:induchoodanvs2004\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact_Me-00D9FF?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-00D9FF?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/induchoodan8546](https://github.com/induchoodan8546)">     \<img src="[https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://instagram.com/induchoodan_2004](https://instagram.com/induchoodan_2004)">     \<img src="[https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a> \</p>
 
-- 📫 How to reach me **induchoodanvs2004@gmail.com**
+---
 
-- ⚡ Fun fact **i am a good storyteller**
+## 🧠 About Me
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/indu choodan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="indu choodan" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/indu choodan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="indu choodan" height="30" width="40" /></a>
-<a href="https://instagram.com/induchoodan_2004" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="induchoodan_2004" height="30" width="40" /></a>
-</p>
+I'm a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning, passionate about building intelligent systems that solve real-world problems.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/><a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+My interests lie at the intersection of AI research, software engineering, and practical application development.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=induchoodan8546&show_icons=true&locale=en&layout=compact" alt="induchoodan8546" /></p>
+- 🤖 Exploring **Local LLMs, Autonomous AI Agents and Agentic Systems**.
+- 🧠 Building solutions using **Machine Learning and Deep Learning**.
+- 💻 Developing intelligent applications and full-stack solutions.
+- 🔬 Interested in AI research, explainable AI and emerging technologies.
+- 🚀 Turning experimental ideas into practical, usable products.
+- ✍️ A storyteller who enjoys creative problem-solving.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=induchoodan8546&show_icons=true&locale=en" alt="induchoodan8546" /></p>
+**My philosophy:** Don't just use technology. Understand it, experiment with it, and build something meaningful with it.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=induchoodan8546&" alt="induchoodan8546" /></p>
+---
 
+## 🏆 Recognition & Achievements
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/TinkerHub-Top_200_Projects-blueviolet?style=for-the-badge](https://img.shields.io/badge/TinkerHub-Top_200_Projects-blueviolet?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Award-Best_Use_of_Local_LLM-00D9FF?style=for-the-badge](https://img.shields.io/badge/Award-Best_Use_of_Local_LLM-00D9FF?style=for-the-badge)" />
+\</p>
+
+- Recognized among the **Top 200 projects** at TinkerHub Useless Projects.
+- Received the **Best Use of Local LLM** award.
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 VAAK — Multilingual Speech Processing
+
+An AI-powered speech transcription and subtitle generation project.
+
+- Speech recognition using OpenAI Whisper.
+- Multilingual transcription and translation experimentation.
+- Subtitle generation with SRT support.
+- Python-based processing pipeline.
+
+### 🧠 Brain Tumor Classification
+
+An AI-powered medical image classification project.
+
+- Deep learning using TensorFlow and Keras.
+- MobileNetV2 transfer learning.
+- MRI image classification.
+- Exploring explainable healthcare AI.
+
+### 🏠 PAVI — AI Sustainable Home Assistant
+
+An intelligent home sustainability concept focused on energy efficiency.
+
+- Energy monitoring.
+- Carbon footprint tracking.
+- AI-assisted sustainability insights.
+
+### 🖥️ Local AI & Autonomous Agents
+
+Exploring intelligent desktop applications powered by locally running language models.
+
+- Local LLM integration.
+- Agent-based workflows.
+- Offline-first AI application development.
+
+---
+
+## ⚙️ Tech Stack & Tools
+
+### Programming Languages
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,c,java,html,css,js](https://skillicons.dev/icons?i=python,c,java,html,css,js)" />
+\</p>
+
+### AI / Machine Learning
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,opencv,sklearn](https://skillicons.dev/icons?i=tensorflow,opencv,sklearn)" />
+\</p>
+
+### Web Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nodejs,html,css](https://skillicons.dev/icons?i=react,nodejs,html,css)" />
+\</p>
+
+### Development Tools
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,pycharm,figma](https://skillicons.dev/icons?i=git,github,vscode,pycharm,figma)" />
+\</p>
+
+### Areas of Exploration
+
+`Local LLMs` · `RAG` · `Agentic AI` · `Deep Learning` · `Computer Vision` · `NLP` · `Generative AI` · `Intelligent Applications`
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=induchoodan8546&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=induchoodan8546\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=induchoodan8546&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=induchoodan8546\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img width="75%" src="[https://streak-stats.demolab.com?user=induchoodan8546&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=induchoodan8546\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+---
+
+## 🐍 Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/induchoodan8546/induchoodan8546/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/induchoodan8546/induchoodan8546/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution snake animation" />
+\</p>
+
+---
+
+## 🌐 Let's Connect
+
+I'm always interested in collaborating, discussing AI, exploring innovative ideas and building meaningful technology.
+
+\<p align="center">
+&#x20; \<a href="mailto\:induchoodanvs2004\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-Contact-red?style=flat-square&logo=gmail](https://img.shields.io/badge/Gmail-Contact-red?style=flat-square\&logo=gmail)" />
+&#x20; \</a>
+&#x20; \<a href="[https://instagram.com/induchoodan_2004](https://instagram.com/induchoodan_2004)">
+&#x20;   \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square\&logo=instagram)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/induchoodan8546](https://github.com/induchoodan8546)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Explore_Repositories-black?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-Explore_Repositories-black?style=flat-square\&logo=github)" />
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<b>Building the future, one experiment at a time. 🚀\</b>
+\</p>
