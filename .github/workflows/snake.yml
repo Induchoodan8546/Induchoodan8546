@@ -17,18 +17,13 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
       - name: Generate snake animation
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake-dark.svg?color_snake=#f8fafc&color_dots=#0d1117,#083344,#0e7490,#22d3ee,#00D9FF
-
-      - name: Slow down snake
-        run: python3 .github/scripts/restyle-snake.py
+            dist/grid-snake.svg
+            dist/grid-snake-dark.svg?palette=github-dark
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v4
