@@ -153,7 +153,7 @@ Exploring intelligent desktop applications powered by locally running language m
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/induchoodan8546/induchoodan8546/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/induchoodan8546/induchoodan8546/output/github-snake-arcade.svg" />
 </p>
 
 ---
