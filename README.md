@@ -13,6 +13,9 @@
   <a href="https://github.com/induchoodan8546">
     <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" />
   </a>
+  <a href="https://www.linkedin.com/in/induchoodan-v-s-027513291">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
   <a href="https://instagram.com/induchoodan_2004">
     <img src="https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
@@ -153,7 +156,7 @@ Exploring intelligent desktop applications powered by locally running language m
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/induchoodan8546/induchoodan8546/output/github-snake-arcade.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/induchoodan8546/induchoodan8546/output/github-snake-dark.svg" />
 </p>
 
 ---
@@ -165,6 +168,9 @@ I'm always interested in collaborating, discussing AI, exploring innovative idea
 <p align="center">
   <a href="mailto:induchoodanvs2004@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Contact-red?style=flat-square&logo=gmail" />
+  </a>
+  <a href="https://www.linkedin.com/in/induchoodan-v-s-027513291">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" />
   </a>
   <a href="https://instagram.com/induchoodan_2004">
     <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram" />
